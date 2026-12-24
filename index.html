@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regalo Navidad Ori 💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="escenario">
+
+    <!-- PANTALLA 1: BIENVENIDA -->
+    <section class="pantalla" id="inicio">
+
+        <p class="etiqueta">✧ ✧ ✧ ✧ ✧ ✧ ✧ ✧ ✧</p>
+
+        <h1>
+            Feliz Navidad
+            <span>♡ My dear Ori ♡</span>
+        </h1>
+
+        <p class="mensaje">
+            Esta Navidad hay algo especial
+            esperándote...
+        </p>
+
+        <div class="regalo" id="regalo">
+            <span class="regalo-icono">🎁</span>
+            <span class="indicacion">
+                Haz clic para descubrir tu regalo
+            </span>
+        </div>
+
+        <button id="abrirRegalo">
+            Abrir regalo ♡
+        </button>
+
+        <p class="firma">
+            Un pequeño regalo para mi pequeño amor 💗
+        </p>
+
+    </section>
+
+
+    <!-- PANTALLA 2: PRIMERA SORPRESA -->
+    <section class="pantalla oculta" id="sorpresa">
+
+        <p class="etiqueta">♡ ALGO ESPECIAL ♡</p>
+
+        <p class="mensaje">
+            No existe un solo día en el que no agradezca tenerte como hermana,
+            porque si hay algo que tengo completamente claro es que, entre tantas personas
+            que existen en este mundo, tú siempre vas a tener un lugar que nadie más podrá
+            ocupar en mi corazón.
+        </p>
+
+        <p>Eres y siempre serás la persona que más amo en esta vida.</p>
+        <br>
+        <p>Quiero darte una regalo</p>
+
+        <div class="contenedor-imagen">
+            <img src="img/Kuromis.png" alt="Kuromi">
+        </div>
+
+        <p class="mensaje">
+            ¡Pero espera! Alguien quiere arruinar la Navidad...
+        </p>
+
+        <button id="iniciarJuego">
+            ¡Defender mi regalo! 😔
+        </button>
+
+        <p class="firma">
+            Con todo mi amor, para siempre. 💗
+        </p>
+
+    </section>
+
+
+    <!-- PANTALLA 3: BATALLA CONTRA EL GRINCH -->
+    <section class="pantalla oculta" id="juego">
+
+        <p class="etiqueta">🚨 EMERGENCIA NAVIDEÑA 🚨</p>
+
+        <h1>¡Oh no!</h1>
+
+        <p class="mensaje">
+            ¡El Grinch quiere robar tu regalo!
+            ¡Detenlo!
+        </p>
+
+        <div class="escena-batalla" id="arena">
+
+            <div class="grinch" id="grinch">
+
+                <img src="img/Grinch.png" alt="El Grinch">
+
+                <span id="fraseGrinch">¡Es míooo!</span>
+
+            </div>
+
+            <!-- BATE -->
+            <div id="bateArrastrable" class="bate-arrastrable">
+
+                <img
+                    src="img/Bate.png"
+                    alt="Bate mágico de Kuromi"
+                    draggable="false"
+                >
+
+            </div>
+
+        </div>
+
+        <p class="instruccion">
+            ¡Dale clic al bate y acaba con el Grinch!
+        </p>
+
+        <p class="contador" id="contador">
+            Golpes: 0 / 5
+        </p>
+
+        <p class="resultado" id="resultado"></p>
+
+        <button id="continuar" class="oculta">
+            ¡Recupera tu regalo! 💜
+        </button>
+
+    </section>
+
+
+    <!-- PANTALLA 4: VICTORIA -->
+    <section class="pantalla oculta" id="victoria">
+
+        <p class="etiqueta">♡ MISIÓN COMPLETADA ♡</p>
+
+        <h1>¡LO LOGRASTE!</h1>
+
+        <div class="premio">🎁💜</div>
+
+        <p class="mensaje">
+            ¡El Grinch salió corriendo!
+            Tu regalo está a salvo, Ori.
+            Ahora puedes descubrir lo que preparé para ti...
+        </p>
+
+        <button id="verCarta">
+            Descubrir mi carta 💌
+        </button>
+
+        <p class="firma">
+            Eres mi persona favorita ♡
+        </p>
+
+    </section>
+
+
+    <!-- PANTALLA 5: CARTA -->
+    <section class="pantalla oculta" id="carta">
+
+        <p class="etiqueta">♡ UNA CARTA PARA TI ♡</p>
+
+        <h1>
+            Para mi Ori
+            <span>Con todo mi corazón</span>
+        </h1>
+
+        <div class="carta-contenido">
+
+            <p>Mi bebé...</p>
+
+            <p>
+                Si llegaste hasta aquí, significa que sobreviviste al Grinch, 
+                encontraste todos tus regalos y superaste cada reto. 
+                Pero todavía me faltaba entregarte el regalo más importante: 
+                recordarte lo muchísimo que te amo. 💗💗💗
+            </p>
+
+            <div class="galeria-corazones">
+    <div class="foto-corazon">
+        <img src="img/Corazon1.jpeg" alt="Un recuerdo juntas">
+    </div>
+
+    <div class="foto-corazon">
+        <img src="img/Corazon2.jpeg" alt="Un recuerdo juntas">
+    </div>
+
+    <div class="foto-corazon">
+        <img src="img/Corazon3.jpeg" alt="Un recuerdo juntas">
+    </div>
+
+    <div class="foto-corazon">
+        <img src="img/Corazon4.jpeg" alt="Un recuerdo juntas">
+    </div>
+</div>
+
+<p class="frase-recuerdos">
+    Cada foto guarda un pedacito de mi felicidad,
+    y en todas estás tú. 💜
+</p>
+
+            <p>
+                Si algún día dudas de ti misma, quiero que recuerdes
+                que tienes a alguien que cree en ti incluso en los
+                momentos en los que tú no puedes hacerlo. 
+                Si algún día sientes que el mundo pesa demasiado,
+                recuerda que no tienes que cargar con todo sola.
+                Si alguna vez lloras, quiero que sepas que siempre tendrás
+                un hombro al cual acudir. Y si alguna vez olvidas lo especial que eres,
+                aquí estaré para repetírtelo las veces que sean necesarias.
+            </p>
+            <br>
+            <p>TE AMO</p>
+
+        </div>
+
+        <p class="firma">
+            Te amo de aqui a la luna y de regreso. 💜
+        </p>
+        <br>
+
+    </section>
+
+    <!-- PANTALLA 6: BUSCAR LOS CINCO REGALOS -->
+    <section class="pantalla oculta" id="apagon">
+
+        <p class="etiqueta">🌙 MISIÓN SECRETA 🌙</p>
+
+        <h1>¡Se fue la luz!</h1>
+
+        <p class="mensaje">
+            ¡El Grinch ha apagado todas las luces!
+            Busca los cinco regalos usando tu linterna.
+        </p>
+
+        <p class="contador" id="contadorRegalos">
+            Regalos por encontrar: 0 / 5
+        </p>
+
+        <div class="zona-regalos">
+
+            <button class="regalo-busqueda" data-regalo="1" aria-label="Regalo uno">
+                <img src="img/Regalo1.png" alt="Regalo uno">
+            </button>
+
+            <button class="regalo-busqueda" data-regalo="2" aria-label="Regalo dos">
+                <img src="img/Regalo2.png" alt="Regalo dos">
+            </button>
+
+            <button class="regalo-busqueda" data-regalo="3" aria-label="Regalo tres">
+                <img src="img/Regalo3.png" alt="Regalo tres">
+            </button>
+
+            <button class="regalo-busqueda" data-regalo="4" aria-label="Regalo cuatro">
+                <img src="img/Regalo4.png" alt="Regalo cuatro">
+            </button>
+
+            <button class="regalo-busqueda" data-regalo="5" aria-label="Regalo cinco">
+                <img src="img/Regalo5.png" alt="Regalo cinco">
+            </button>
+
+        </div>
+
+        <p class="instruccion">
+            🔦 Mueve tu linterna y descubre los regalos.
+        </p>
+
+        <button id="continuarBusqueda" class="oculta">
+            ¡Encontré todos! 
+        </button>
+
+        <!-- MODAL DE RECUERDOS -->
+        <div class="modal-recuerdo oculta" id="modalRecuerdo">
+
+            <div class="recuerdo-tarjeta">
+
+                <p class="etiqueta">♡ UN RECUERDO PARA TI ♡</p>
+
+                <h2 id="tituloRecuerdo">
+                    ¡Encontraste un regalo!
+                </h2>
+
+                <div class="marco-foto">
+                    <img id="fotoRecuerdo" src="" alt="Nuestro recuerdo">
+                </div>
+
+                <p id="fraseRecuerdo" class="frase-recuerdo"></p>
+
+                <button id="cerrarRecuerdo">
+                    Guardar recuerdo 💗
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PANTALLA 7: ÚLTIMO RETO -->
+    <section class="pantalla oculta" id="ultimoJuego">
+
+        <p class="etiqueta">❄️ ÚLTIMO RETO ❄️</p>
+
+        <h1>¡El Grinch ha regresado!</h1>
+
+        <p class="mensaje">
+            ¡No piensa rendirse! Esquiva sus bolas de nieve
+            y sobrevive hasta que termine el tiempo.
+        </p>
+
+        <div class="marcador-juego">
+
+            <p id="vidas">❤️ ❤️ ❤️ ❤️ ❤️</p>
+
+            <p id="tiempo">Tiempo: 20 segundos</p>
+
+        </div>
+
+        <div class="arena-esquivar" id="arenaEsquivar">
+
+            <div class="grinch-lanzador" id="grinchLanzador">
+                <img src="img/Personaje2.png" alt="Grinch">
+            </div>
+
+            <div class="personaje-ori" id="personajeOri">
+                <img src="img/Personaje.png" alt="Ori">
+            </div>
+
+        </div>
+
+        <p class="instruccion">
+            ⬅️ ➡️ Usa las flechas para moverte y esquivar.
+        </p>
+
+        <div class="controles-movimiento">
+
+            <button id="moverIzquierda">⬅️</button>
+
+            <button id="moverDerecha">➡️</button>
+
+        </div>
+
+        <p id="mensajeJuego" class="resultado"></p>
+
+        <button id="reintentarJuego" class="oculta">
+            ¡Intentar de nuevo! 💜
+        </button>
+
+        <button id="terminarJuego" class="oculta">
+    💌
+</button>
+
+    </section>
+    
+<!-- PANTALLA 8: ÚLTIMO REGALO -->
+<!-- SORPRESA FINAL -->
+
+
+<!-- PANTALLA 8: ÚLTIMO REGALO -->
+<section id="regaloFinal" class="pantalla oculta">
+
+    <div class="sorpresa-final">
+
+        <p class="etiqueta">♡ UN ÚLTIMO DETALLE ♡</p>
+
+        <h2>♡ Un último regalito para ti ♡ </h2>
+
+        <div class="foto-final-marco" id="fotoFinalContenedor">
+            <img
+                src="img/KRegalo.png"
+                id="fotoFinal"
+                alt="Nuestro recuerdo especial"
+            >
+            <span>Para mi persona favorita ♡</span>
+        </div>
+
+        <p class="texto-cajita" id="textoCajita">
+            Toca nuestra foto para descubrir tu último regalo.
+        </p>
+
+        <div class="mensaje-secreto oculta" id="mensajeSecreto">
+
+            <h2>¡El último regalo eres tú! 💗</h2>
+
+            <p>
+                Si pudiera pedir un deseo para toda la vida,
+                sería que nunca nos falten motivos para reír,
+                abrazarnos y seguir creando recuerdos juntas.
+                Gracias por ser mi hermana y mi persona favorita.
+            </p>
+
+            <p>No sé cómo explicarte lo mucho que te quiero. 
+               Eres mi hermana, pero también eres la persona con la que
+               quiero compartir muchísimas cosas de la vida.
+               Quiero seguir riéndome contigo por cualquier cosa, 
+               molestarte, hacer planes, contarnos cosas y 
+               crear recuerdos que algún día podamos mirar y decir: ¿Te acuerdas de eso?</p>
+
+               <p>Sé que no siempre todo es perfecto,
+                 que a veces tenemos nuestros momentos 
+                 y que no siempre estamos de acuerdo, 
+                 pero eso no cambia ni un poquito lo importante que eres para mí.</p>
+            
+               <h3>Te amoooo. 💗</h3>
+
+        </div>
+
+    </div>
+
+    <!-- CONTENEDOR DE LA LLUVIA DE FLORES -->
+    <div id="lluviaFlores" class="lluvia-flores"></div>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
